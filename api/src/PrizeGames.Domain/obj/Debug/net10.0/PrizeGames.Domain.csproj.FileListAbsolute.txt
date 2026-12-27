@@ -1,0 +1,12 @@
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/bin/Debug/net10.0/PrizeGames.Domain.deps.json
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/bin/Debug/net10.0/PrizeGames.Domain.dll
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/bin/Debug/net10.0/PrizeGames.Domain.pdb
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/PrizeGames.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/PrizeGames.Domain.AssemblyInfoInputs.cache
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/PrizeGames.Domain.AssemblyInfo.cs
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/PrizeGames.Domain.csproj.CoreCompileInputs.cache
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/PrizeGames.Domain.sourcelink.json
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/PrizeGames.Domain.dll
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/refint/PrizeGames.Domain.dll
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/PrizeGames.Domain.pdb
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Domain/obj/Debug/net10.0/ref/PrizeGames.Domain.dll

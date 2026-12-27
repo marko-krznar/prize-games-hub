@@ -1,0 +1,5 @@
+{
+  "PrizeGames.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/batman\/Projects\/prize-games-hub\/api\/src\/PrizeGames.Api",
+  "PrizeGames.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/batman\/Projects\/prize-games-hub\/api\/src\/PrizeGames.Domain",
+  "PrizeGames.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "\/Users\/batman\/Projects\/prize-games-hub\/api\/src\/PrizeGames.Infrastructure"
+}

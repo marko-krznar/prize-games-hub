@@ -1,0 +1,16 @@
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/bin/Debug/net10.0/PrizeGames.Infrastructure.deps.json
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/bin/Debug/net10.0/PrizeGames.Infrastructure.dll
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/bin/Debug/net10.0/PrizeGames.Infrastructure.pdb
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/bin/Debug/net10.0/PrizeGames.Domain.dll
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/bin/Debug/net10.0/PrizeGames.Domain.pdb
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGames.Infrastructure.csproj.AssemblyReference.cache
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGames.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGames.Infrastructure.AssemblyInfoInputs.cache
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGames.Infrastructure.AssemblyInfo.cs
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGames.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGames.Infrastructure.sourcelink.json
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGam.7B79EB87.Up2Date
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGames.Infrastructure.dll
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/refint/PrizeGames.Infrastructure.dll
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/PrizeGames.Infrastructure.pdb
+/Users/batman/Projects/prize-games-hub/api/src/PrizeGames.Infrastructure/obj/Debug/net10.0/ref/PrizeGames.Infrastructure.dll
