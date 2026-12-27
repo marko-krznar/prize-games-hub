@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PrizeGames.Api/PrizeGames.Api.csproj" />
+    <Project Path="src/PrizeGames.Domain/PrizeGames.Domain.csproj" />
+    <Project Path="src/PrizeGames.Infrastructure/PrizeGames.Infrastructure.csproj" />
+    <Project Path="src/PrizeGames.Worker/PrizeGames.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PrizeGames.Api.Tests/PrizeGames.Api.Tests.csproj" />
+  </Folder>
+</Solution>
