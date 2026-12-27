@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+
+<html lang="hr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-tertiary-container": "#ffdfa1",
+          "tertiary-fixed-dim": "#e6c278",
+          "on-surface": "#1b1c1c",
+          "surface-container": "#f0edea",
+          "on-secondary-container": "#426a5e",
+          "surface-container-lowest": "#ffffff",
+          "surface-variant": "#e4e2e2",
+          "tertiary-container": "#7c6121",
+          "surface-dim": "#dbdada",
+          "outline": "#717975",
+          "on-secondary-fixed-variant": "#254e43",
+          "primary": "#335349",
+          "surface-container-highest": "#e8e5e2",
+          "inverse-primary": "#abcec2",
+          "error-container": "#ffdad6",
+          "on-error": "#ffffff",
+          "surface-bright": "#fbf9f9",
+          "secondary-fixed-dim": "#a4d0c0",
+          "background": "#fbf9f9",
+          "surface-container-low": "#f6f4f2",
+          "on-tertiary-fixed-variant": "#5b4303",
+          "surface-container-high": "#eae7e4",
+          "primary-container": "#4b6b61",
+          "secondary-fixed": "#c0ecdc",
+          "on-primary-container": "#c7eadd",
+          "on-primary-fixed-variant": "#2d4d44",
+          "on-tertiary": "#ffffff",
+          "on-error-container": "#93000a",
+          "outline-variant": "#c1c8c4",
+          "tertiary": "#624909",
+          "on-primary-fixed": "#002019",
+          "tertiary-fixed": "#ffdf9f",
+          "primary-fixed-dim": "#abcec2",
+          "on-secondary-fixed": "#002019",
+          "secondary-container": "#bde9d9",
+          "surface": "#fbf9f9",
+          "on-primary": "#ffffff",
+          "primary-fixed": "#c7eadd",
+          "on-background": "#1b1c1c",
+          "on-tertiary-fixed": "#261a00",
+          "inverse-surface": "#303031",
+          "error": "#ba1a1a",
+          "surface-tint": "#45655b",
+          "on-secondary": "#ffffff",
+          "secondary": "#3d665a",
+          "inverse-on-surface": "#f2f0f0",
+          "on-surface-variant": "#414845",
+          "rosewater": "#f4a292",
+          "rosewater-light": "#fef3f1",
+          "rosewater-deep": "#fa8072",
+          "buttercream": "#f6d186",
+          "mint-light": "#e2ece8",
+          "mint-soft": "#a8c5bc",
+          "mint-accent": "#76a092"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "gutter": "1.25rem",
+          "space-xs": "0.25rem",
+          "gutter-mobile": "0.75rem",
+          "margin-mobile": "1rem",
+          "space-sm": "0.5rem",
+          "space-xl": "2rem",
+          "space-md": "0.75rem",
+          "space-lg": "1.25rem",
+          "margin": "2rem"
+        },
+        "fontFamily": {
+          "display-lg-mobile": ["Inter"],
+          "headline-lg": ["Inter"],
+          "display-lg": ["Inter"],
+          "label-md": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "headline-sm": ["Inter"],
+          "body-md": ["Inter"],
+          "title-md": ["Inter"],
+          "label-lg": ["Inter"],
+          "body-lg": ["Inter"],
+          "label-sm": ["Inter"],
+          "headline-md": ["Inter"],
+          "body-sm": ["Inter"],
+          "title-lg": ["Inter"]
+        },
+        "fontSize": {
+          "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.03em", "fontWeight": "700"}],
+          "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+          "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "600"}],
+          "headline-sm": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+          "title-lg": ["18px", {"lineHeight": "26px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+          "title-md": ["16px", {"lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600"}],
+          "body-lg": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+          "body-md": ["14px", {"lineHeight": "22px", "letterSpacing": "0em", "fontWeight": "400"}],
+          "body-sm": ["12px", {"lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+          "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+          "label-md": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+          "label-sm": ["10px", {"lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700"}]
+        }
+      },
+    },
+  };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-[#faf8f8]/90 backdrop-blur-xl border-b border-[#eae6e5] shadow-[0_1px_8px_rgba(75,107,97,0.06)]"><div class="h-16 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg flex-shrink-0"><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-lg bg-primary-container text-white flex items-center justify-center shadow-xs"><span class="material-symbols-outlined text-lg">featured_seasonal_and_gifts</span></div><span class="font-title-md text-title-md text-primary font-bold">Nagradne Igre Hub</span></div><nav class="hidden xl:flex items-center gap-1.5" data-active-classes="bg-primary-container text-on-primary-container font-headline-sm"><a aria-current="page" class="px-3.5 py-1.5 rounded-lg transition-colors bg-primary-container text-white font-label-md text-label-md shadow-xs" data-path="sve-nagradne-igre" href="#">Sve nagradne igre</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#eaf1ee] transition-colors" data-path="zavrsi-uskoro" href="#">Završava uskoro</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#eaf1ee] transition-colors" data-path="dobitnici" href="#">Dobitnici</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#eaf1ee] transition-colors" data-path="po-trgovinama" href="#">Po trgovinama</a><a class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-[#eaf1ee] transition-colors" data-path="dodaj-igru" href="#">Dodaj igru</a></nav></div><div class="flex items-center gap-space-md flex-1 max-w-md justify-end"><div class="relative w-full max-w-xs hidden md:block"><div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-outline"><span class="material-symbols-outlined text-lg">search</span></div><input class="w-full h-10 pl-9 pr-14 rounded-lg bg-surface-container-lowest text-on-surface font-body-sm text-body-sm placeholder:text-outline border border-[#e5eae7] focus:outline-none focus:ring-2 focus:ring-primary-container shadow-xs" placeholder="Pretraži nagradne igre, brendove..." type="text"/><div class="absolute inset-y-0 right-0 pr-2.5 flex items-center"><kbd class="px-1.5 py-0.5 rounded bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant">⌘K</kbd></div></div><div class="relative flex items-center"><button class="flex items-center gap-space-xs h-9 px-2.5 rounded-full bg-[#f0edea] hover:bg-[#e5eae7] transition-colors text-on-surface border border-[#e5eae7]" type="button"><span class="material-symbols-outlined text-base text-primary">public</span><span class="font-label-md text-label-md">HR 🇭🇷</span><span class="material-symbols-outlined text-sm text-outline">expand_more</span></button></div><button aria-label="Obavijesti" class="relative p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-[#f0edea] transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-rosewater-deep"></span></button><div class="flex items-center gap-space-sm pl-2"><button class="flex items-center gap-space-xs rounded-full p-0.5 hover:ring-2 hover:ring-mint-soft transition-all" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHu6XqN0hnvL-1Hi_-Z_x_OpLkNFvF0NrIHV6qEWpzuqOLISd388gbl6amyjb6jR6ft2_H1BLBoT0XnOQFQ3I8KUWRtkOwCSJcXLlhIpM_-qvfrG-lNTwdjD3fuGxQaS-5BFxbshisSK1dhysvx24gPrZ_mx-ZV2ktDvsHIGj-LdnbhvD2nmggCI-dnYeDFfs3Q8f8UUQ-gV2T32sGHQojHD_8yvTFgkLiqTJwyeQCJ21xDBoxRSnD"/><span class="material-symbols-outlined text-outline text-base hidden sm:inline-block">expand_more</span></button></div></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow & Metric Ticker Section -->
+<section class="relative w-full bg-[#f6f4f2] px-6 lg:px-12 py-space-xl overflow-hidden border-b border-[#e5eae7]">
+<div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-mint-light/60 blur-3xl pointer-events-none"></div>
+<div class="absolute top-1/2 -left-20 w-80 h-80 rounded-full bg-rosewater-light/70 blur-3xl pointer-events-none"></div>
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg relative z-10">
+<!-- Breadcrumb & Status Pill -->
+<div class="flex items-center justify-between gap-space-md flex-wrap">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md">
+<span class="hover:text-primary cursor-pointer">Početna</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-on-surface font-semibold">Katalog nagradnih igara</span>
+</div>
+<div class="flex items-center gap-space-xs px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-[#e5eae7] shadow-xs">
+<span class="w-2 h-2 rounded-full bg-[#4B6B61] animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Ažurirano danas u 11:30 • Ministarstvo financija RH</span>
+</div>
+</div>
+<!-- Main Section Header -->
+<div class="max-w-3xl flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md text-primary font-semibold tracking-wider uppercase flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-rosewater-deep"></span> Službeni registar nagradnih igara</span>
+<h1 class="font-headline-lg text-headline-lg text-primary font-bold tracking-tight">
+          Pronađi sve aktivne nagradne igre na jednom mjestu
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Pristupite 100% verificiranim nagradnim igrama, natječajima i dobitnicima u Republici Hrvatskoj i Europskoj uniji. Filtrirajte po vrsti prijave, nagradnom fondu i trgovačkim lancima.
+        </p>
+</div>
+<!-- Quick Metrics Bar -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-space-md pt-space-xs">
+<div class="p-4 rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs flex items-center gap-space-md group hover:border-mint-soft hover:shadow-sm transition-all">
+<div class="w-12 h-12 rounded-lg bg-mint-light text-primary flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl">local_fire_department</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">142</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Aktivne nagradne igre</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs flex items-center gap-space-md group hover:border-rosewater hover:shadow-sm transition-all">
+<div class="w-12 h-12 rounded-lg bg-rosewater-light text-rosewater-deep flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl">featured_seasonal_and_gifts</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">1.450.000 €</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ukupni nagradni fond</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs flex items-center gap-space-md group hover:border-[#f6d186] hover:shadow-sm transition-all">
+<div class="w-12 h-12 rounded-lg bg-[#fff8eb] text-[#8c671b] flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl">hourglass_bottom</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">18</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Završava ovaj tjedan</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs flex items-center gap-space-md group hover:border-mint-soft hover:shadow-sm transition-all">
+<div class="w-12 h-12 rounded-lg bg-[#eef5f2] text-primary-container flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">100% Legalno</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Klasa Min. Financija</span>
+</div>
+</div>
+</div>
+<!-- Quick Fast-Filter Presets Pills -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1 pt-2">
+<button class="px-4 py-2 rounded-full bg-primary-container text-white font-label-md text-label-md flex items-center gap-1.5 shadow-xs whitespace-nowrap" type="button">
+<span class="material-symbols-outlined text-sm">dashboard</span> Sve igre (142)
+        </button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest border border-[#e5eae7] text-on-surface font-label-md text-label-md hover:bg-rosewater-light hover:border-rosewater transition-colors shadow-xs whitespace-nowrap flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-sm text-rosewater-deep">redeem</span> Bez kupnje (Besplatno)
+          <span class="px-2 py-0.5 rounded-full bg-rosewater-light text-rosewater-deep font-bold text-xs">32</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest border border-[#e5eae7] text-on-surface font-label-md text-label-md hover:bg-mint-light hover:border-mint-soft transition-colors shadow-xs whitespace-nowrap flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-sm text-primary-container">receipt_long</span> SMS &amp; Fiskalni račun
+          <span class="px-2 py-0.5 rounded-full bg-mint-light text-primary font-bold text-xs">64</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest border border-[#e5eae7] text-on-surface font-label-md text-label-md hover:bg-mint-light hover:border-mint-soft transition-colors shadow-xs whitespace-nowrap flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-sm text-primary-container">directions_car</span> Automobili
+          <span class="px-2 py-0.5 rounded-full bg-mint-light text-primary font-bold text-xs">9</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest border border-[#e5eae7] text-on-surface font-label-md text-label-md hover:bg-rosewater-light hover:border-rosewater transition-colors shadow-xs whitespace-nowrap flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-sm text-rosewater-deep">shopping_cart</span> Kaufland / Konzum / Lidl
+          <span class="px-2 py-0.5 rounded-full bg-[#f6f4f2] text-on-surface-variant font-bold text-xs">48</span>
+</button>
+<button class="px-4 py-2 rounded-full bg-surface-container-lowest border border-[#e5eae7] text-on-surface font-label-md text-label-md hover:bg-mint-light hover:border-mint-soft transition-colors shadow-xs whitespace-nowrap flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-sm text-primary-container">photo_camera</span> Instagram / TikTok
+          <span class="px-2 py-0.5 rounded-full bg-[#f6f4f2] text-on-surface-variant font-bold text-xs">24</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Featured Mega Jackpot Spotlight (2 Asymmetric Hero Cards) -->
+<section class="w-full px-6 lg:px-12 py-space-lg">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-rosewater-deep text-2xl">stars</span>
+<h2 class="font-headline-md text-headline-md text-primary font-bold">Istaknuti Mega Nagradni Fondovi</h2>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1">
+          Verificirano od uredništva <span class="material-symbols-outlined text-primary-container text-base">check_circle</span>
+</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-space-lg">
+<!-- Spotlight Card 1: Kaufland Audi A3 -->
+<div class="rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-sm hover:shadow-md transition-shadow overflow-hidden flex flex-col md:flex-row relative group">
+<div class="md:w-5/12 relative min-h-[220px]">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek modern metallic Audi A3 Sportback automobile parked in a sunny Mediterranean urban plaza in Zagreb, hyper-realistic commercial automotive photography, crisp reflections, clean deep indigo and warm amber lighting accents, high dynamic range." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSnkDMxbJh-RVHP82snqMuj-9RmQdELtMbTDxbkyK6YiUx4Q_SfCyHz50dSZZu4DZmLVyz2zlKwqETgPiSRPc_oxj6sn7v8J-wl8S6OfTOm7MeIvnxE7SgG_VGoieQrHRJp4dtjhzZBMVOh-N2OzQipsQfzSjny9LkUDiClQgUZMDNoLdHPx_oWOkuWnOel4DcI6Ee6Uv_QKfiDPqp92u1j4wBBee18B_obcob4Z68fnAfBwKuOkCt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/25 to-transparent"></div>
+<div class="absolute top-3 left-3 flex flex-col gap-1">
+<span class="px-2.5 py-1 rounded-md bg-rosewater-deep text-white font-label-sm text-label-sm font-bold shadow-sm">
+                ISTAKNUTO
+              </span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest/95 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold">
+                Auto + 50x Bonova
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 text-white">
+<span class="font-label-sm text-label-sm uppercase tracking-wider block opacity-90 text-mint-light">Fond nagrada</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-[#f6d186]">55.000 €</span>
+</div>
+</div>
+<div class="md:w-7/12 p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-lowest">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-7 h-7 rounded-lg bg-mint-light text-primary flex items-center justify-center text-xs font-bold">
+                    K
+                  </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Kaufland Hrvatska</span>
+</div>
+<div class="flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-rosewater-light text-rosewater-deep font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-sm">alarm</span> Još 6 dana
+                </div>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold line-clamp-2">
+                Velika ljetna Kaufland nagradna igra: Osvoji novi Audi A3 Sportback i 50x 500 € kartica
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                Kupite bilo koje proizvode u iznosu od najmanje 20 € u bilo kojoj Kaufland poslovnici i pošaljite broj računa putem SMS poruke ili web obrasca.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs border-t border-[#f0edea]">
+<div class="grid grid-cols-2 gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-primary-container">receipt</span> Račun min. 20 €
+                </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-primary-container">event</span> Do: 15.07.2025.
+                </div>
+</div>
+<div class="flex items-center gap-space-xs pt-1">
+<button class="flex-1 h-10 rounded-lg bg-primary-container hover:bg-primary text-white font-label-md text-label-md font-semibold transition-all flex items-center justify-center gap-1.5 shadow-xs" type="button">
+<span>Sudjeluj i pročitaj pravila</span>
+<span class="material-symbols-outlined text-sm">arrow_outward</span>
+</button>
+<button class="w-10 h-10 rounded-lg bg-[#f6f4f2] hover:bg-mint-light text-primary-container flex items-center justify-center transition-colors border border-[#e5eae7]" title="Spremi u favorite" type="button">
+<span class="material-symbols-outlined text-lg">bookmark_border</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Spotlight Card 2: Coca-Cola UEFA -->
+<div class="rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-sm hover:shadow-md transition-shadow overflow-hidden flex flex-col md:flex-row relative group">
+<div class="md:w-5/12 relative min-h-[220px]">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Dynamic energetic photograph of a modern living room stadium lounge with a Sony PlayStation 5 Slim console, authentic UEFA Champions League match ticket vouchers on sleek acrylic stand, surrounded by festive soft stadium lights and cinematic indigo atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS5hq1B7qAHHM7XMUO5sAMUK1izpJjaXeO028l92dCViwY-BRLCu77fd5IbDs8BIiHzyGXsSDg4lihCjFiYoQ7GyPYODw-Bw21xzjbfpypdSXRjhVNu6pmrGSt1dYZxeUpbO28D75_yEMwjJ8NSfeDhkTq2o_hTGRcjOWEsH1nuZem0GtlpIsjtttFPXyeH9WooracqKZUzncVCNENYKS3Z_ophwPH-aQXTwhMVFeuKSS_9RvLb2wb"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/25 to-transparent"></div>
+<div class="absolute top-3 left-3 flex flex-col gap-1">
+<span class="px-2.5 py-1 rounded-md bg-primary-container text-white font-label-sm text-label-sm font-bold shadow-sm">
+                SUPER NAGRADA
+              </span>
+<span class="px-2 py-0.5 rounded-md bg-surface-container-lowest/95 backdrop-blur-sm text-primary font-label-sm text-label-sm font-semibold">
+                VIP Putovanje + PS5
+              </span>
+</div>
+<div class="absolute bottom-3 left-3 text-white">
+<span class="font-label-sm text-label-sm uppercase tracking-wider block opacity-90 text-mint-light">Fond nagrada</span>
+<span class="font-headline-sm text-headline-sm font-extrabold text-[#f6d186]">38.400 €</span>
+</div>
+</div>
+<div class="md:w-7/12 p-space-md flex flex-col justify-between gap-space-sm bg-surface-container-lowest">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<div class="w-7 h-7 rounded-lg bg-rosewater-light text-rosewater-deep flex items-center justify-center text-xs font-bold">
+                    CC
+                  </div>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Coca-Cola Adria</span>
+</div>
+<div class="flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-mint-light text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-sm">schedule</span> Još 19 dana
+                </div>
+</div>
+<h3 class="font-title-md text-title-md text-primary font-bold line-clamp-2">
+                Coca-Cola &amp; UEFA: Osvoji VIP putovanje na finale i 30x PlayStation 5 Slim paketa
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                Pronađite 10-znamenkasti kod ispod promotivnih zatvarača i unesite ga u službenu Coca-Cola aplikaciju za bodove i direktno izvlačenje.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-xs border-t border-[#f0edea]">
+<div class="grid grid-cols-2 gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-primary-container">smartphone</span> Kod ispod čepa
+                </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-primary-container">event</span> Do: 28.07.2025.
+                </div>
+</div>
+<div class="flex items-center gap-space-xs pt-1">
+<button class="flex-1 h-10 rounded-lg bg-primary-container hover:bg-primary text-white font-label-md text-label-md font-semibold transition-all flex items-center justify-center gap-1.5 shadow-xs" type="button">
+<span>Sudjeluj i pročitaj pravila</span>
+<span class="material-symbols-outlined text-sm">arrow_outward</span>
+</button>
+<button class="w-10 h-10 rounded-lg bg-[#f6f4f2] hover:bg-mint-light text-primary-container flex items-center justify-center transition-colors border border-[#e5eae7]" title="Spremi u favorite" type="button">
+<span class="material-symbols-outlined text-lg">bookmark_border</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Two-Column Main Content & Faceted Explorer Layout -->
+<section class="w-full px-6 lg:px-12 py-space-md">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-start gap-space-lg">
+<!-- Left Sidebar: Faceted Filters (shadcn style accordion & checkboxes) -->
+<aside class="w-full lg:w-[280px] flex-shrink-0 flex flex-col gap-space-md">
+<!-- Filter Card -->
+<div class="w-full bg-surface-container-lowest rounded-xl border border-[#e5eae7] shadow-xs p-5 flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-xl">tune</span>
+<span class="font-title-md text-title-md text-primary font-bold">Filteri</span>
+</div>
+<button class="font-label-sm text-label-sm text-rosewater-deep hover:underline cursor-pointer" type="button">
+              Poništi sve
+            </button>
+</div>
+<!-- Active Filter Tags -->
+<div class="flex flex-wrap gap-1.5 pt-1">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-mint-light text-primary font-label-sm text-label-sm">
+              Hrvatska
+              <span class="material-symbols-outlined text-xs cursor-pointer hover:text-rosewater-deep">close</span>
+</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-rosewater-light text-rosewater-deep font-label-sm text-label-sm">
+              Aktivno
+              <span class="material-symbols-outlined text-xs cursor-pointer hover:text-error">close</span>
+</span>
+</div>
+<div class="h-[1px] bg-[#f0edea]"></div>
+<!-- Filter Group 1: Regija / Država -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-bold cursor-pointer">
+<span>Država &amp; Regija</span>
+<span class="material-symbols-outlined text-sm text-on-surface-variant">expand_less</span>
+</div>
+<div class="flex flex-col gap-2 pt-2">
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Hrvatska 🇭🇷</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">112</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Slovenija 🇸🇮</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">18</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">EU / Online 🇪🇺</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">12</span>
+</label>
+</div>
+</div>
+<div class="h-[1px] bg-[#f0edea]"></div>
+<!-- Filter Group 2: Vrsta prijave (Entry Type) -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-bold cursor-pointer">
+<span>Način sudjelovanja</span>
+<span class="material-symbols-outlined text-sm text-on-surface-variant">expand_less</span>
+</div>
+<div class="flex flex-col gap-2 pt-2">
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">SMS &amp; Unos računa</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">64</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Bez kupnje / Web obrazac</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">32</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Društvene mreže (IG / FB)</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">24</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Kreativni nagradni natječaj</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Aplikacija trgovine</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">8</span>
+</label>
+</div>
+</div>
+<div class="h-[1px] bg-[#f0edea]"></div>
+<!-- Filter Group 3: Nagrade (Prize Category) -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-bold cursor-pointer">
+<span>Kategorija nagrada</span>
+<span class="material-symbols-outlined text-sm text-on-surface-variant">expand_less</span>
+</div>
+<div class="flex flex-col gap-2 pt-2">
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Automobili &amp; Vozila</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">9</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input checked="" class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Novac &amp; Poklon kartice</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">52</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Pametni telefoni &amp; Tehnika</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">28</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Putovanja &amp; Vikendi</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">16</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Kućanski aparati</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">21</span>
+</label>
+</div>
+</div>
+<div class="h-[1px] bg-[#f0edea]"></div>
+<!-- Filter Group 4: Trgovine & Brandovi -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-bold cursor-pointer">
+<span>Trgovine i trgovački lanci</span>
+<span class="material-symbols-outlined text-sm text-on-surface-variant">expand_less</span>
+</div>
+<div class="flex flex-col gap-2 pt-2">
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Kaufland</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">15</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Konzum</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">14</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">dm drogerie markt</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">11</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Müller</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">8</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">SPAR &amp; Interspar</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">10</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">Lidl</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">9</span>
+</label>
+<label class="flex items-center justify-between text-on-surface font-body-sm text-body-sm cursor-pointer group">
+<span class="flex items-center gap-2">
+<input class="w-4 h-4 rounded border-[#c1c8c4] text-primary-container focus:ring-primary-container" type="checkbox"/>
+<span class="group-hover:text-primary">INA / Petrol</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">6</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Verification Banner Widget -->
+<div class="p-4 rounded-xl bg-mint-light/60 border border-[#e5eae7] shadow-xs flex flex-col gap-2">
+<div class="flex items-center gap-2 text-primary font-label-md text-label-md font-bold">
+<span class="material-symbols-outlined text-lg">policy</span>
+<span>Zaštita potrošača</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            U katalog uvrštavamo isključivo nagradne igre s pravomoćnim rješenjem Porezne uprave i objavljenim pravilima.
+          </p>
+</div>
+</aside>
+<!-- Main Directory Feed Area -->
+<div class="flex-1 w-full flex flex-col gap-space-md">
+<!-- Header Bar: Stats, Segmented Grid/List Switcher, Sorting -->
+<div class="w-full bg-surface-container-lowest p-4 rounded-xl border border-[#e5eae7] shadow-xs flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="font-title-md text-title-md text-primary font-bold">Aktivne igre</span>
+<span class="px-2.5 py-0.5 rounded-full bg-mint-light text-primary font-label-sm text-label-sm font-semibold">
+              Prikazano 6 od 142
+            </span>
+</div>
+<div class="flex items-center gap-space-md w-full sm:w-auto justify-between sm:justify-end">
+<!-- View Mode Switcher -->
+<div class="flex items-center p-1 rounded-lg bg-[#f0edea]">
+<button class="p-1.5 rounded-md bg-surface-container-lowest text-primary shadow-xs" title="Mrežni prikaz" type="button">
+<span class="material-symbols-outlined text-lg">grid_view</span>
+</button>
+<button class="p-1.5 rounded-md text-on-surface-variant hover:text-on-surface" title="Popisni prikaz" type="button">
+<span class="material-symbols-outlined text-lg">view_list</span>
+</button>
+</div>
+<!-- Sort Dropdown -->
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden md:inline">Sortiraj po:</span>
+<div class="relative">
+<select class="h-9 pl-3 pr-8 rounded-lg bg-[#f6f4f2] text-on-surface font-label-md text-label-md border border-[#e5eae7] focus:ring-2 focus:ring-primary-container appearance-none cursor-pointer">
+<option selected="">Završava najprije ⏳</option>
+<option>Najnovije dodano 🆕</option>
+<option>Vrijednost nagrada (Silazno) 💶</option>
+<option>Najviše prijava 🔥</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-2 text-sm text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Contest Cards 3-Column Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-space-md">
+<!-- Card 1: dm drogerie markt -->
+<div class="rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs hover:shadow-md hover:border-mint-soft transition-all flex flex-col justify-between overflow-hidden group">
+<div class="relative h-44 w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A luxurious collection of modern organic beauty cosmetics, high-end skincare bottles, Dyson Airwrap styler, and wellness gift vouchers arranged neatly in a bright sunlit minimalist spa bathroom setting with warm sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdHniGqSAkdNEAxt-pRnBiCeJ0sl44mPqwCkmB1EM1l-bIKcAL02iXw9isuSoXXaOw2KTgRfGKvlN9NYD5V2kqYWiMV3pkrmVjDwCLl5XHOEQIp7bn8Bn5YGugj6LT7gsA2imhhk_BndBWRj4kBGPyOisKmWXqg8UWB4ufO62yALyRxwWsAp6juRMGxTLsjJjoweeTRl89Qo1cf1xcVWA9tL_5hq3K8NZ7nTnY3KKIJWgK3IZ8aeZf"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-rosewater-deep text-white font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-xs">timer</span> Još 18 sati!
+                </span>
+</div>
+<div class="absolute top-2.5 right-2.5">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-outline hover:text-rosewater-deep flex items-center justify-center transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5">
+<div class="px-2.5 py-1 rounded-md bg-primary-container/95 backdrop-blur-sm text-white font-label-sm text-label-sm font-bold truncate">
+                  Glavna nagrada: Dyson Airwrap + 1.000 € bon
+                </div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-space-sm flex-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-[#f6d186] text-primary flex items-center justify-center text-xs font-bold">dm</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">dm drogerie markt</span>
+</div>
+<span class="text-xs px-2 py-0.5 rounded-full bg-[#f6f4f2] text-on-surface font-medium">Račun min. 15 €</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-bold line-clamp-2 leading-snug">
+                dm ljetni sjaj: Osvoji premium beauty setove i 20x dm darovnih kartica
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                Kupite bilo koja 2 proizvoda za sunčanje u dm prodavaonicama ili dm online shopu i prijavite broj računa.
+              </p>
+<div class="pt-2 flex flex-col gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary-container">verified_user</span>
+<span class="truncate">Klasa: UP/I-460-02/25-01/184</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-rosewater-deep">calendar_today</span>
+<span>Rok: 12.07.2025. (Izvlačenje 14.07.)</span>
+</div>
+</div>
+</div>
+<div class="p-4 pt-0">
+<button class="w-full h-9 rounded-lg bg-mint-light hover:bg-primary-container hover:text-white text-primary font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span>Pogledaj detalje</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Podravka & Konzum -->
+<div class="rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs hover:shadow-md hover:border-mint-soft transition-all flex flex-col justify-between overflow-hidden group">
+<div class="relative h-44 w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A bright contemporary Scandinavian kitchen with a family cooking dinner using Vegeta seasonings and Podravka culinary products, next to a displayed Apple iPhone 16 Pro and Apple Watch Ultra, sharp studio lighting, commercial still life." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKyrNv2Q_dgY6ne7_gDOAe6oZFjHcw82_tkS3GdvmjrN1W2Qd7v2jIGHEoO03ReSWRgg8sWicM4AUCt13D4A7KiJUDHgvFrQKp1gc9UScIdoukA9hvexFvu0tbgWPqjjjnB5kJNOBvUiH8pFmSBINN89ZvUqkorfdAKr3VZ77DHOjErlb_zsWNoq_zOIFIKlnWOhGWTQaW2F0IDicE0swWOyOWt4YxphX2SUHr01y5UcbfW0SKQ9ew"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-rosewater-light text-rosewater-deep font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-xs">schedule</span> Još 4 dana
+                </span>
+</div>
+<div class="absolute top-2.5 right-2.5">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-outline hover:text-rosewater-deep flex items-center justify-center transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5">
+<div class="px-2.5 py-1 rounded-md bg-primary-container/95 backdrop-blur-sm text-white font-label-sm text-label-sm font-bold truncate">
+                  Glavna nagrada: iPhone 16 Pro + Apple Watch
+                </div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-space-sm flex-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-rosewater-deep text-white flex items-center justify-center text-xs font-bold">P</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Podravka d.d. / Konzum</span>
+</div>
+<span class="text-xs px-2 py-0.5 rounded-full bg-[#f6f4f2] text-on-surface font-medium">SMS prijava</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-bold line-clamp-2 leading-snug">
+                Kuhaj s Podravkom u Konzumu: Osvoji novi Apple tehnološki paket i bonove
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                Kupite bilo koja dva Podravka proizvoda na jednom računu u Konzum trgovinama i pošaljite SMS s ključnom riječi KONZUM.
+              </p>
+<div class="pt-2 flex flex-col gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary-container">verified_user</span>
+<span class="truncate">Klasa: UP/I-460-02/25-01/198</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-rosewater-deep">calendar_today</span>
+<span>Rok: 16.07.2025.</span>
+</div>
+</div>
+</div>
+<div class="p-4 pt-0">
+<button class="w-full h-9 rounded-lg bg-mint-light hover:bg-primary-container hover:text-white text-primary font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span>Pogledaj detalje</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Ožujsko pivo (BMW 1) -->
+<div class="rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs hover:shadow-md hover:border-mint-soft transition-all flex flex-col justify-between overflow-hidden group">
+<div class="relative h-44 w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A brand new navy blue BMW 1 Series hatchback parked in front of a modern sports arena at dusk with glowing tail lights, professional commercial automotive photography, dramatic contrast, high resolution." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC4NA4HvPMnyiChLaIFfGe92LwBB_Y_1-vPEvwydvyAwE1k6pkytLMdTvUIfnnoQJiElwVophFT4OMxnZONOiLix3LX1bwMJu-NT12RLTGHCF1FUg0OT2hbpHcbNuBEX9aTcQ6vRxfHF2xyBtAUOGLbUGgRlmttyD3-7QRBCgHRHMaXw1NEJe_JXBIM-3vX9gzHEy26fSXdicV7BdJXWeZlqaH-y6rS8FAamFEytaS6mZ06a_IqscH"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-mint-light text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-xs">schedule</span> Još 12 dana
+                </span>
+</div>
+<div class="absolute top-2.5 right-2.5">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-outline hover:text-rosewater-deep flex items-center justify-center transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5">
+<div class="px-2.5 py-1 rounded-md bg-[#f6d186] text-primary font-label-sm text-label-sm font-bold truncate">
+                  Glavna nagrada: BMW Serija 1 (Vrijednost 34.000 €)
+                </div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-space-sm flex-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-[#f6d186] text-primary flex items-center justify-center text-xs font-bold">ŽUJA</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Zagrebačka Pivovara</span>
+</div>
+<span class="text-xs px-2 py-0.5 rounded-full bg-[#f6f4f2] text-on-surface font-medium">Kod ispod čepa</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-bold line-clamp-2 leading-snug">
+                Žuja te vozi u novoj pili: Osvoji BMW 118i i 100x nogometnih dresova
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                Unesite jedinstvene kodove ispod krunskih čepova Ožujskog Piva na službenoj web stranici ili putem SMS-a na broj 60054.
+              </p>
+<div class="pt-2 flex flex-col gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary-container">verified_user</span>
+<span class="truncate">Klasa: UP/I-460-02/25-01/087</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-rosewater-deep">calendar_today</span>
+<span>Rok: 24.07.2025.</span>
+</div>
+</div>
+</div>
+<div class="p-4 pt-0">
+<button class="w-full h-9 rounded-lg bg-mint-light hover:bg-primary-container hover:text-white text-primary font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span>Pogledaj detalje</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 4: Cedevita (Besplatno / Instagram) -->
+<div class="rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs hover:shadow-md hover:border-mint-soft transition-all flex flex-col justify-between overflow-hidden group">
+<div class="relative h-44 w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A sunny vibrant picnic scene on an Adriatic seaside cliff with fresh orange slices, chilled glasses of orange juice, colorful canvas beach tote bags, and instant polaroid cameras, joyful summer lifestyle aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8bFINUHvBb-29dPjq6PgmbyH54TootSI6dB3RDekWiV12CWcKiE0xvKboUSSOiFamaV0JlKeehA7iCGU4NseBA_0uGb7pHkMzGOk6X-WHQTV_4hYGoJ442PkrrraIaEXB9kMPIxriuMH8uw2rmGT-uPtK4CZ48c9ivul8-9w9hUhZnycHbc_K9OS0SmxdVPLem587oKH92PLz-vXQv8pYM58T00iEY7X1-MznRr3JIUg9pK_OSQ7G"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-primary-container text-white font-label-sm text-label-sm font-bold flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-xs">redeem</span> Bez kupnje
+                </span>
+</div>
+<div class="absolute top-2.5 right-2.5">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-outline hover:text-rosewater-deep flex items-center justify-center transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5">
+<div class="px-2.5 py-1 rounded-md bg-primary-container/95 backdrop-blur-sm text-white font-label-sm text-label-sm font-bold truncate">
+                  Glavna nagrada: 3x Vikend u Rovinju + Ljetni paketi
+                </div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-space-sm flex-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-rosewater-deep text-white flex items-center justify-center text-xs font-bold">C</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Cedevita / Atlantic Grupa</span>
+</div>
+<span class="text-xs px-2 py-0.5 rounded-full bg-[#f6f4f2] text-on-surface font-medium">Instagram natječaj</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-bold line-clamp-2 leading-snug">
+                Podijeli ljetnu energiju uz Cedevitu: Nagrađujemo najkreativnije fotografije
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                Objavite svoju najotkačeniju ljetnu fotografiju s Cedevita čašom na Instagram storyju uz hashtag #OsvjeziLjeto i tag @cedevitahrvatska.
+              </p>
+<div class="pt-2 flex flex-col gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary-container">verified_user</span>
+<span class="truncate">Kreativni natječaj (Žiriranje)</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-rosewater-deep">calendar_today</span>
+<span>Rok: 18.07.2025.</span>
+</div>
+</div>
+</div>
+<div class="p-4 pt-0">
+<button class="w-full h-9 rounded-lg bg-mint-light hover:bg-primary-container hover:text-white text-primary font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span>Pogledaj detalje</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 5: SPAR & Jamnica -->
+<div class="rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs hover:shadow-md hover:border-mint-soft transition-all flex flex-col justify-between overflow-hidden group">
+<div class="relative h-44 w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern stylish electric city bicycle with built-in helmet, basket, and Garmin navigation unit displayed in a pristine minimalist studio showroom, soft warm accents, professional lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw5H9DZlJFMCo5RcxHcf8PWQmo2i2MSan3R_kcVEoq7wdoW7u396jDSc1NdmhxU6X9AA8javiUndeYqpd-ZK4PjmnIpshZLrFTciY3f2NzCBV2V4Uc51FCf2vLreTkZWWNBJaBypwhvxkvD94iAMLuEAY8cEQBc_l54C8_GMdssrjd_ZRa_6uNlm4Hz_l0rEgiYrAdIXhe1DxXAuNduAZBD8xCo_3bMUIzQb015oKar-Rgk2gCIVO4"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-mint-light text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-xs">schedule</span> Još 15 dana
+                </span>
+</div>
+<div class="absolute top-2.5 right-2.5">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-outline hover:text-rosewater-deep flex items-center justify-center transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5">
+<div class="px-2.5 py-1 rounded-md bg-primary-container/95 backdrop-blur-sm text-white font-label-sm text-label-sm font-bold truncate">
+                  Glavna nagrada: 5x Električni bicikl Cube + Jamnica zalihe
+                </div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-space-sm flex-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-primary text-white flex items-center justify-center text-xs font-bold">SPAR</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">SPAR &amp; Jamnica</span>
+</div>
+<span class="text-xs px-2 py-0.5 rounded-full bg-[#f6f4f2] text-on-surface font-medium">Web unos računa</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-bold line-clamp-2 leading-snug">
+                Ljetni val uz Jamnicu u SPAR-u: Osvoji premium Cube e-bicikle za ljeto
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                Kupite bilo koje pakiranje Jamnice ili Jamnice Botanica u SPAR ili INTERSPAR trgovinama i unesite podatke s računa.
+              </p>
+<div class="pt-2 flex flex-col gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary-container">verified_user</span>
+<span class="truncate">Klasa: UP/I-460-02/25-01/211</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-rosewater-deep">calendar_today</span>
+<span>Rok: 27.07.2025.</span>
+</div>
+</div>
+</div>
+<div class="p-4 pt-0">
+<button class="w-full h-9 rounded-lg bg-mint-light hover:bg-primary-container hover:text-white text-primary font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span>Pogledaj detalje</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Card 6: INA Loyalty Potrošačka kartica -->
+<div class="rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs hover:shadow-md hover:border-mint-soft transition-all flex flex-col justify-between overflow-hidden group">
+<div class="relative h-44 w-full overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A premium embossed platinum fuel credit card lying on a luxury car leather dashboard next to a modern automotive steering wheel with highway sunset background, crisp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBpGavGwFIGfMG8DZ7FrJp7MobYCagUUR40xPkaQH6HUEJm-nBZqq57fYTaGAU0LhRE8HzsbUN7-HrfC6edZKlLZt59wJaBSV1RnCQVyzlO8gstASbEQ5y9XsR9YiTFl3ORXAtq2INN6lzakFeoBL1C_z-Ub2-aDjkwVYjcPI-qeQZuUrIodBqp3ZJrb8_m8IfmxY0UfBlVetPW3IBMTB55Qw5awv4nR2BKpqI6c788tMmBasLdGAK"/>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5">
+<span class="px-2.5 py-1 rounded-md bg-mint-light text-primary font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-xs">
+<span class="material-symbols-outlined text-xs">schedule</span> Još 21 dan
+                </span>
+</div>
+<div class="absolute top-2.5 right-2.5">
+<button class="w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-outline hover:text-rosewater-deep flex items-center justify-center transition-colors shadow-xs" type="button">
+<span class="material-symbols-outlined text-base">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5">
+<div class="px-2.5 py-1 rounded-md bg-primary-container/95 backdrop-blur-sm text-white font-label-sm text-label-sm font-bold truncate">
+                  Glavna nagrada: 5.000 € na INA kartici za gorivo
+                </div>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-space-sm flex-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-primary text-white flex items-center justify-center text-xs font-bold">INA</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">INA d.d. / Loyalty</span>
+</div>
+<span class="text-xs px-2 py-0.5 rounded-full bg-[#f6f4f2] text-on-surface font-medium">INA Loyalty App</span>
+</div>
+<h4 class="font-title-md text-title-md text-primary font-bold line-clamp-2 leading-snug">
+                INA Loyalty ljetna nagradna igra: Toči Class Plus gorivo i putuj besplatno
+              </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+                Natočite min. 30 litara bilo kojeg Class Plus Expert goriva i skenirajte INA Loyalty karticu pri svakom plaćanju.
+              </p>
+<div class="pt-2 flex flex-col gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-primary-container">verified_user</span>
+<span class="truncate">Klasa: UP/I-460-02/25-01/142</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-xs text-rosewater-deep">calendar_today</span>
+<span>Rok: 02.08.2025.</span>
+</div>
+</div>
+</div>
+<div class="p-4 pt-0">
+<button class="w-full h-9 rounded-lg bg-mint-light hover:bg-primary-container hover:text-white text-primary font-label-md text-label-md font-semibold transition-colors flex items-center justify-center gap-1" type="button">
+<span>Pogledaj detalje</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Pagination (shadcn design pattern) -->
+<div class="w-full bg-surface-container-lowest p-4 rounded-xl border border-[#e5eae7] shadow-xs flex items-center justify-between mt-space-sm flex-wrap gap-space-sm">
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+            Prikazano <span class="font-semibold text-on-surface">1 - 6</span> od ukupno <span class="font-semibold text-on-surface">142</span> nagradne igre
+          </div>
+<div class="flex items-center gap-1">
+<button class="h-9 px-3 rounded-lg bg-[#f6f4f2] border border-[#e5eae7] text-on-surface-variant hover:text-on-surface hover:bg-[#eae7e4] font-label-sm text-label-sm flex items-center gap-1 transition-colors disabled:opacity-40" disabled="" type="button">
+<span class="material-symbols-outlined text-sm">chevron_left</span> Prethodna
+            </button>
+<button class="w-9 h-9 rounded-lg bg-primary-container text-white font-label-md text-label-md font-bold shadow-xs" type="button">
+              1
+            </button>
+<button class="w-9 h-9 rounded-lg bg-[#f6f4f2] border border-[#e5eae7] text-on-surface hover:bg-[#eae7e4] font-label-md text-label-md transition-colors" type="button">
+              2
+            </button>
+<button class="w-9 h-9 rounded-lg bg-[#f6f4f2] border border-[#e5eae7] text-on-surface hover:bg-[#eae7e4] font-label-md text-label-md transition-colors" type="button">
+              3
+            </button>
+<span class="px-1 text-on-surface-variant">…</span>
+<button class="w-9 h-9 rounded-lg bg-[#f6f4f2] border border-[#e5eae7] text-on-surface hover:bg-[#eae7e4] font-label-md text-label-md transition-colors" type="button">
+              24
+            </button>
+<button class="h-9 px-3 rounded-lg bg-[#f6f4f2] border border-[#e5eae7] text-on-surface hover:bg-[#eae7e4] font-label-sm text-label-sm flex items-center gap-1 transition-colors" type="button">
+              Sljedeća <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- SEO Educational Hub: How Prize Contests Work in Croatia -->
+<div class="w-full bg-[#f6f4f2] rounded-xl p-space-lg border border-[#e5eae7] shadow-xs flex flex-col gap-space-md mt-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-2xl">gavel</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">
+              Kako funkcioniraju nagradne igre u Hrvatskoj? (Vodič za sudionike)
+            </h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="p-5 rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs flex flex-col gap-2">
+<div class="w-8 h-8 rounded-full bg-mint-light flex items-center justify-center text-primary font-bold text-sm">
+                1
+              </div>
+<h5 class="font-title-md text-title-md text-primary font-semibold">Službeno odobrenje</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Svaki priređivač u RH dužan je ishoditi suglasnost i Klasu Ministarstva financija, Porezne uprave, te uplatiti 5% nagradnog fonda Crvenom križu.
+              </p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs flex flex-col gap-2">
+<div class="w-8 h-8 rounded-full bg-mint-light flex items-center justify-center text-primary font-bold text-sm">
+                2
+              </div>
+<h5 class="font-title-md text-title-md text-primary font-semibold">Objava pravila</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Pravila se moraju javno objaviti prije početka nagradne igre u dnevnim novinama ili na službenim internetskim stranicama uz navođenje točnih datuma izvlačenja.
+              </p>
+</div>
+<div class="p-5 rounded-xl bg-surface-container-lowest border border-[#e5eae7] shadow-xs flex flex-col gap-2">
+<div class="w-8 h-8 rounded-full bg-mint-light flex items-center justify-center text-primary font-bold text-sm">
+                3
+              </div>
+<h5 class="font-title-md text-title-md text-primary font-semibold">Nadzor i dobitnici</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Izvlačenje provodi tročlana komisija (uz prisustvo javnog bilježnika za veće nagrade). Dobitnici se objavljuju u roku od najviše 8 dana na webu priređivača.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+  // Simple micro-interactions for favorite toggling & filter responsive toggling
+  document.addEventListener('DOMContentLoaded', () => {
+    const favButtons = document.querySelectorAll('button[title="Spremi u favorite"], button[title="Spremi"]');
+    favButtons.forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (icon) {
+          if (icon.textContent === 'bookmark_border') {
+            icon.textContent = 'bookmark';
+            icon.classList.add('text-primary-container');
+          } else if (icon.textContent === 'favorite_border') {
+            icon.textContent = 'favorite';
+            icon.classList.add('text-rosewater-deep');
+          } else if (icon.textContent === 'favorite') {
+            icon.textContent = 'favorite_border';
+            icon.classList.remove('text-rosewater-deep');
+          } else {
+            icon.textContent = 'bookmark_border';
+            icon.classList.remove('text-primary-container');
+          }
+        }
+      });
+    });
+  });
+</script></main><footer class="w-full bg-[#f6f4f2] border-t border-[#e5eae7] mt-space-xl"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-space-xl flex flex-col gap-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary-container text-2xl">verified_user</span><span class="font-title-md text-title-md text-primary font-bold">Nagradne Igre Hub</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Vodeći neovisni katalog i analitička platforma za verificirane nagradne igre, natječaje i dobitnike u Republici Hrvatskoj i Europskoj uniji.</p><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-base text-rosewater-deep">gavel</span><span class="font-label-sm text-label-sm">Odobrenja Ministarstva financija RH</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-on-surface font-semibold">Brza navigacija</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm"><li class="text-on-surface-variant hover:text-primary cursor-pointer">Aktualne nagradne igre</li><li class="text-on-surface-variant hover:text-primary cursor-pointer">Arhiva objavljenih dobitnika</li><li class="text-on-surface-variant hover:text-primary cursor-pointer">Pravilnici i uvjeti sudjelovanja</li><li class="text-on-surface-variant hover:text-primary cursor-pointer">Česta pitanja (FAQ)</li></ul></div><div class="flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-on-surface font-semibold">Regulatorna transparentnost</span><p class="font-body-sm text-body-sm text-on-surface-variant">Sve igre u katalogu posjeduju službenu suglasnost i klasu Ministarstva financija RH (Zakon o igrama na sreću, NN 87/08 - 114/22).</p><div class="p-space-sm rounded-xl bg-surface-container-lowest border border-[#e5eae7] flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary-container text-xl">security</span><span class="font-label-sm text-label-sm text-on-surface font-medium">100% Verificirana i legalna izvlačenja</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-on-surface font-semibold">Newsletter obavijesti</span><p class="font-body-sm text-body-sm text-on-surface-variant">Primajte tjedni sažetak novih nagradnih igara s visokim nagradnim fondovima.</p><div class="flex gap-space-xs"><input class="h-10 px-3 flex-1 rounded-lg bg-surface-container-lowest border border-[#e5eae7] text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Vaša e-mail adresa" type="email"/><button class="h-10 px-4 rounded-lg bg-primary-container text-white font-label-md text-label-md hover:bg-primary transition-colors" type="button">Prijava</button></div></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-md border-t border-[#eae7e4]"><span class="font-label-sm text-label-sm text-on-surface-variant">© 2025 Prize Games Hub (Nagradne Igre). Sva prava pridržana.</span><div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant"><span class="hover:text-primary cursor-pointer">Uvjeti korištenja</span><span class="hover:text-primary cursor-pointer">Zaštita privatnosti (GDPR)</span><span class="hover:text-primary cursor-pointer">Prijava neispravnosti</span></div></div></div></footer></body></html>
